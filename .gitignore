@@ -1,0 +1,7 @@
+build/
+*.iso
+*.o
+*.elf
+*.elf32
+qemu.log
+logs.txt
