@@ -1,5 +1,5 @@
 qemu-system-i386 \
-  -m 1G \
+  -m 256M \
   -display sdl \
   -cdrom acorn.iso \
   -boot d \

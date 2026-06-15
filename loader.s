@@ -1,7 +1,7 @@
 BITS 32
 
 global loader
-extern testfunc
+extern main
 
 MAGIC_NUMBER equ 0x1BADB002
 FLAGS        equ 0x0 
@@ -16,10 +16,8 @@ align 4
 
 section .text
 loader: 
-      push dword 3 
-      push dword 2
-      push dword 1
-      call testfunc
+      mov esp, kernel_stack + KERNEL_STACK_SIZE
+      call main
 .hang:
       jmp .hang
 

@@ -12,7 +12,7 @@ SRC_S   := $(wildcard *.s)
 OBJECTS := $(addprefix $(BUILD_DIR)/, $(SRC_C:.c=.o) $(SRC_S:.s=.o))
 
 # Flags
-CFLAGS  := -m32 -ffreestanding -Wall -Wextra -Werror -O2 -c
+CFLAGS  := -m32 -ffreestanding -Wall -Wextra -Werror -O2 -c -Iinclude
 ASFLAGS := -f elf32
 LDFLAGS := -T link.ld -m elf_i386
 
