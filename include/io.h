@@ -15,5 +15,4 @@ void wCharToBuffer(uint8_t letter, uint16_t row, uint16_t col, uint8_t fg_col,
                    uint8_t bg_col);
 void move_cursor(uint16_t pos); 
 void scroll(uint16_t row);
-
-void write_to_screen(const char *buf, uint16_t pos);
+uint16_t write_to_screen(const char *buf, uint16_t pos);

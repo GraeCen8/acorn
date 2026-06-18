@@ -4,6 +4,9 @@
 
 int main(void) {
   char *out = "hello world";
-  write_to_screen(out, 0);
+  int pos = 0;
+  pos = write_to_screen(out, pos);
+  char *out2 = "   goodbye";
+  pos = write_to_screen(out2, pos);
   return 0;
 }

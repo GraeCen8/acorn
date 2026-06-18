@@ -34,8 +34,10 @@ void scroll(uint16_t row) {
   outb(CRTC_DATA_PORT, pos_low_byte);
 }
 
-void write_to_screen(const char *buf, uint16_t pos) {
-  for (int i = pos; buf[i] != '\0'; i++) {
+uint16_t write_to_screen(const char *buf, uint16_t pos) {
+  int i = pos; 
+  for (; buf[i] != '\0'; i++) {
     wCharToBuffer(buf[i], (int)i / 80, i % 80, WHITE, BLACK);
   }
+  return pos + i;
 }
